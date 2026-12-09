@@ -67,4 +67,3 @@ Ce document recense les différentes captures d'écran de référence illustrant
 
 • Pilotage : accueil admin, vue d'ensemble des événements, création et gestion des états/actions.
 • Suivi & Journaux : liste des participants par événement et accès aux logs de l'application.
-Si vous souhaitez ajouter une table des matières cliquable en haut du fichier ou des légendes détaillées sous chaque image, faites-le-moi savoir.
